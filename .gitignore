@@ -1,0 +1,9 @@
+~$*
+*.tmp
+*.inspect.ndjson
+.DS_Store
+Thumbs.db
+.codex-tmp/
+.codex_review/
+qa/
+
