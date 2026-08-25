@@ -7,7 +7,22 @@ La unidad aborda poblaciones, arreglos, recorridos, variación, movimiento, cond
 ## Organización
 
 - `Clases U2/`: ocho presentaciones PowerPoint con notas para el profesor y apoyos visuales.
-- `complementos U2/`: introducción metodológica, ejercicio en parejas, bitácora y pauta del informe, y prueba individual.
+- `complementos U2/`: introducción metodológica, guías conceptuales y laboratorios por clase, ejercicio en parejas, bitácora, pauta del informe y prueba individual.
+
+## Material de apoyo al estudiante
+
+Los complementos expanden las clases sin convertirlas en manuales de sintaxis. Cada guía parte por el modelo conceptual, propone una predicción antes del código, presenta un ejemplo comentado con pistas graduadas y termina con un experimento controlado, evidencia para la bitácora y autoevaluación.
+
+- `U2-C0`: introducción, metodología, tareas y evaluación de la unidad.
+- `U2-C1`: de un elemento a una población; colecciones, índices y recorridos.
+- `U2-C2`: una regla, tres variaciones; ejercicio comparativo en parejas.
+- `U2-C3`: movimiento como estado, cambio y cadena causal.
+- `U2-C4`: límites como condiciones, respuestas y reglas del mundo.
+- `U2-C5`: funciones como acciones con nombre, entradas, retorno, efecto y alcance.
+- `U2-C6`: vecindad, radio e influencia local.
+- `U2-C7`: emergencia y laboratorio guiado del Juego de la Vida.
+- `U2-C8`: prueba individual de alternativas.
+- `U2 · Bitácora del equipo y pauta del informe`: registro transversal y preparación de la entrega grupal.
 
 ## Secuencia de clases
 
@@ -40,4 +55,3 @@ Este repositorio será la fuente principal para continuar revisando la Unidad 2.
 ## Formatos
 
 Los archivos `.pptx` y `.docx` son editables, pero GitHub los versiona como archivos binarios. Para cambios relevantes, conviene describir en el mensaje del commit qué clases, diapositivas o secciones fueron modificadas.
-
